@@ -1,0 +1,5118 @@
+{
+  "studies": [
+    {
+      "id": "ST-001",
+      "name": "ONCO-2026",
+      "phase": "Phase III",
+      "status": "Active",
+      "targetEnrollment": 500
+    },
+    {
+      "id": "ST-002",
+      "name": "CARDIO-2026",
+      "phase": "Phase II",
+      "status": "Active",
+      "targetEnrollment": 300
+    },
+    {
+      "id": "ST-003",
+      "name": "NEURO-2026",
+      "phase": "Phase II",
+      "status": "Active",
+      "targetEnrollment": 250
+    },
+    {
+      "id": "ST-004",
+      "name": "IMMUNO-2026",
+      "phase": "Phase I",
+      "status": "Active",
+      "targetEnrollment": 150
+    }
+  ],
+  "sites": [
+    {
+      "id": "SITE-001",
+      "studyId": "ST-001",
+      "name": "Mumbai Research Center",
+      "city": "Mumbai",
+      "investigator": "Dr. Amit Sharma",
+      "enrollment": {
+        "target": 100,
+        "enrolled": 82
+      },
+      "openQueries": 4,
+      "overdueVisits": 1,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-002",
+      "studyId": "ST-001",
+      "name": "Pune Clinical Institute",
+      "city": "Pune",
+      "investigator": "Dr. Neha Patil",
+      "enrollment": {
+        "target": 100,
+        "enrolled": 38
+      },
+      "openQueries": 14,
+      "overdueVisits": 6,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-003",
+      "studyId": "ST-002",
+      "name": "Delhi Research Hospital",
+      "city": "Delhi",
+      "investigator": "Dr. Rahul Mehta",
+      "enrollment": {
+        "target": 80,
+        "enrolled": 64
+      },
+      "openQueries": 8,
+      "overdueVisits": 2,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-004",
+      "studyId": "ST-002",
+      "name": "Bangalore Medical College",
+      "city": "Bangalore",
+      "investigator": "Dr. Priya Krishnan",
+      "enrollment": {
+        "target": 75,
+        "enrolled": 45
+      },
+      "openQueries": 10,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-005",
+      "studyId": "ST-003",
+      "name": "Chennai Neuro Institute",
+      "city": "Chennai",
+      "investigator": "Dr. Suresh Reddy",
+      "enrollment": {
+        "target": 60,
+        "enrolled": 52
+      },
+      "openQueries": 3,
+      "overdueVisits": 0,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-006",
+      "studyId": "ST-003",
+      "name": "Hyderabad Brain Research",
+      "city": "Hyderabad",
+      "investigator": "Dr. Kavita Rao",
+      "enrollment": {
+        "target": 65,
+        "enrolled": 28
+      },
+      "openQueries": 12,
+      "overdueVisits": 7,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-007",
+      "studyId": "ST-004",
+      "name": "Kolkata Immunology Center",
+      "city": "Kolkata",
+      "investigator": "Dr. Arjun Das",
+      "enrollment": {
+        "target": 50,
+        "enrolled": 41
+      },
+      "openQueries": 5,
+      "overdueVisits": 1,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-008",
+      "studyId": "ST-004",
+      "name": "Ahmedabad Clinical Trials",
+      "city": "Ahmedabad",
+      "investigator": "Dr. Meera Shah",
+      "enrollment": {
+        "target": 55,
+        "enrolled": 22
+      },
+      "openQueries": 16,
+      "overdueVisits": 8,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-009",
+      "studyId": "ST-001",
+      "name": "Nagpur Oncology Unit",
+      "city": "Nagpur",
+      "investigator": "Dr. Vikram Joshi",
+      "enrollment": {
+        "target": 90,
+        "enrolled": 67
+      },
+      "openQueries": 6,
+      "overdueVisits": 2,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-010",
+      "studyId": "ST-002",
+      "name": "Surat Cardiology Hub",
+      "city": "Surat",
+      "investigator": "Dr. Anjali Desai",
+      "enrollment": {
+        "target": 85,
+        "enrolled": 55
+      },
+      "openQueries": 7,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-011",
+      "studyId": "ST-001",
+      "name": "Jaipur Oncology Unit",
+      "city": "Jaipur",
+      "investigator": "Dr. Rajesh Kumar",
+      "enrollment": {
+        "target": 83,
+        "enrolled": 48
+      },
+      "openQueries": 1,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-012",
+      "studyId": "ST-001",
+      "name": "Lucknow Medical College",
+      "city": "Lucknow",
+      "investigator": "Dr. Sunita Singh",
+      "enrollment": {
+        "target": 104,
+        "enrolled": 91
+      },
+      "openQueries": 5,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-013",
+      "studyId": "ST-001",
+      "name": "Kanpur Neuro Institute",
+      "city": "Kanpur",
+      "investigator": "Dr. Manoj Gupta",
+      "enrollment": {
+        "target": 55,
+        "enrolled": 37
+      },
+      "openQueries": 6,
+      "overdueVisits": 6,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-014",
+      "studyId": "ST-001",
+      "name": "Indore Trial Site",
+      "city": "Indore",
+      "investigator": "Dr. Deepika Agarwal",
+      "enrollment": {
+        "target": 51,
+        "enrolled": 11
+      },
+      "openQueries": 6,
+      "overdueVisits": 3,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-015",
+      "studyId": "ST-001",
+      "name": "Thane Neuro Institute",
+      "city": "Thane",
+      "investigator": "Dr. Sanjay Verma",
+      "enrollment": {
+        "target": 119,
+        "enrolled": 14
+      },
+      "openQueries": 17,
+      "overdueVisits": 7,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-016",
+      "studyId": "ST-001",
+      "name": "Bhopal Oncology Unit",
+      "city": "Bhopal",
+      "investigator": "Dr. Pooja Yadav",
+      "enrollment": {
+        "target": 49,
+        "enrolled": 18
+      },
+      "openQueries": 16,
+      "overdueVisits": 5,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-017",
+      "studyId": "ST-001",
+      "name": "Visakhapatnam Neuro Institute",
+      "city": "Visakhapatnam",
+      "investigator": "Dr. Ashok Jain",
+      "enrollment": {
+        "target": 45,
+        "enrolled": 42
+      },
+      "openQueries": 20,
+      "overdueVisits": 11,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-018",
+      "studyId": "ST-001",
+      "name": "Pimpri Immunology Center",
+      "city": "Pimpri",
+      "investigator": "Dr. Ritu Malhotra",
+      "enrollment": {
+        "target": 102,
+        "enrolled": 61
+      },
+      "openQueries": 3,
+      "overdueVisits": 8,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-019",
+      "studyId": "ST-001",
+      "name": "Patna Research Hospital",
+      "city": "Patna",
+      "investigator": "Dr. Vivek Chopra",
+      "enrollment": {
+        "target": 108,
+        "enrolled": 42
+      },
+      "openQueries": 19,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-020",
+      "studyId": "ST-001",
+      "name": "Vadodara Clinical Institute",
+      "city": "Vadodara",
+      "investigator": "Dr. Shweta Kapoor",
+      "enrollment": {
+        "target": 77,
+        "enrolled": 43
+      },
+      "openQueries": 1,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-021",
+      "studyId": "ST-001",
+      "name": "Ghaziabad Immunology Center",
+      "city": "Ghaziabad",
+      "investigator": "Dr. Naveen Saxena",
+      "enrollment": {
+        "target": 42,
+        "enrolled": 17
+      },
+      "openQueries": 0,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-022",
+      "studyId": "ST-001",
+      "name": "Ludhiana Clinical Institute",
+      "city": "Ludhiana",
+      "investigator": "Dr. Archana Bhatia",
+      "enrollment": {
+        "target": 106,
+        "enrolled": 58
+      },
+      "openQueries": 7,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-023",
+      "studyId": "ST-001",
+      "name": "Agra Immunology Center",
+      "city": "Agra",
+      "investigator": "Dr. Pankaj Mehta",
+      "enrollment": {
+        "target": 97,
+        "enrolled": 81
+      },
+      "openQueries": 6,
+      "overdueVisits": 7,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-024",
+      "studyId": "ST-001",
+      "name": "Nashik Neuro Institute",
+      "city": "Nashik",
+      "investigator": "Dr. Neelam Arora",
+      "enrollment": {
+        "target": 63,
+        "enrolled": 13
+      },
+      "openQueries": 9,
+      "overdueVisits": 0,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-025",
+      "studyId": "ST-001",
+      "name": "Faridabad Trial Site",
+      "city": "Faridabad",
+      "investigator": "Dr. Rohit Goel",
+      "enrollment": {
+        "target": 61,
+        "enrolled": 18
+      },
+      "openQueries": 16,
+      "overdueVisits": 3,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-026",
+      "studyId": "ST-002",
+      "name": "Meerut Medical College",
+      "city": "Meerut",
+      "investigator": "Dr. Swati Mittal",
+      "enrollment": {
+        "target": 110,
+        "enrolled": 67
+      },
+      "openQueries": 1,
+      "overdueVisits": 8,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-027",
+      "studyId": "ST-002",
+      "name": "Rajkot Immunology Center",
+      "city": "Rajkot",
+      "investigator": "Dr. Anil Bansal",
+      "enrollment": {
+        "target": 120,
+        "enrolled": 36
+      },
+      "openQueries": 6,
+      "overdueVisits": 9,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-028",
+      "studyId": "ST-002",
+      "name": "Kalyan Oncology Unit",
+      "city": "Kalyan",
+      "investigator": "Dr. Kiran Agarwal",
+      "enrollment": {
+        "target": 44,
+        "enrolled": 16
+      },
+      "openQueries": 8,
+      "overdueVisits": 11,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-029",
+      "studyId": "ST-002",
+      "name": "Vasai Trial Site",
+      "city": "Vasai",
+      "investigator": "Dr. Sandeep Khanna",
+      "enrollment": {
+        "target": 43,
+        "enrolled": 17
+      },
+      "openQueries": 9,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-030",
+      "studyId": "ST-002",
+      "name": "Varanasi Research Hospital",
+      "city": "Varanasi",
+      "investigator": "Dr. Renu Sharma",
+      "enrollment": {
+        "target": 52,
+        "enrolled": 14
+      },
+      "openQueries": 8,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-031",
+      "studyId": "ST-002",
+      "name": "Srinagar Clinical Institute",
+      "city": "Srinagar",
+      "investigator": "Dr. Ajay Tiwari",
+      "enrollment": {
+        "target": 40,
+        "enrolled": 32
+      },
+      "openQueries": 4,
+      "overdueVisits": 2,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-032",
+      "studyId": "ST-002",
+      "name": "Aurangabad Research Hospital",
+      "city": "Aurangabad",
+      "investigator": "Dr. Meena Joshi",
+      "enrollment": {
+        "target": 47,
+        "enrolled": 30
+      },
+      "openQueries": 8,
+      "overdueVisits": 5,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-033",
+      "studyId": "ST-002",
+      "name": "Dhanbad Research Center",
+      "city": "Dhanbad",
+      "investigator": "Dr. Rajiv Dubey",
+      "enrollment": {
+        "target": 41,
+        "enrolled": 24
+      },
+      "openQueries": 15,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-034",
+      "studyId": "ST-002",
+      "name": "Amritsar Clinical Institute",
+      "city": "Amritsar",
+      "investigator": "Dr. Seema Pandey",
+      "enrollment": {
+        "target": 53,
+        "enrolled": 22
+      },
+      "openQueries": 5,
+      "overdueVisits": 3,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-035",
+      "studyId": "ST-002",
+      "name": "Navi Mumbai Research Hospital",
+      "city": "Navi Mumbai",
+      "investigator": "Dr. Vikas Choudhary",
+      "enrollment": {
+        "target": 48,
+        "enrolled": 40
+      },
+      "openQueries": 5,
+      "overdueVisits": 8,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-036",
+      "studyId": "ST-002",
+      "name": "Allahabad Immunology Center",
+      "city": "Allahabad",
+      "investigator": "Dr. Anju Singh",
+      "enrollment": {
+        "target": 79,
+        "enrolled": 56
+      },
+      "openQueries": 2,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-037",
+      "studyId": "ST-002",
+      "name": "Ranchi Immunology Center",
+      "city": "Ranchi",
+      "investigator": "Dr. Manoj Yadav",
+      "enrollment": {
+        "target": 106,
+        "enrolled": 59
+      },
+      "openQueries": 17,
+      "overdueVisits": 9,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-038",
+      "studyId": "ST-002",
+      "name": "Howrah Research Center",
+      "city": "Howrah",
+      "investigator": "Dr. Rupa Rathore",
+      "enrollment": {
+        "target": 120,
+        "enrolled": 28
+      },
+      "openQueries": 4,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-039",
+      "studyId": "ST-002",
+      "name": "Coimbatore Oncology Unit",
+      "city": "Coimbatore",
+      "investigator": "Dr. Sunil Mishra",
+      "enrollment": {
+        "target": 108,
+        "enrolled": 73
+      },
+      "openQueries": 18,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-040",
+      "studyId": "ST-002",
+      "name": "Jabalpur Clinical Institute",
+      "city": "Jabalpur",
+      "investigator": "Dr. Geeta Chauhan",
+      "enrollment": {
+        "target": 102,
+        "enrolled": 35
+      },
+      "openQueries": 5,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-041",
+      "studyId": "ST-002",
+      "name": "Gwalior Trial Site",
+      "city": "Gwalior",
+      "investigator": "Dr. Arun Trivedi",
+      "enrollment": {
+        "target": 89,
+        "enrolled": 48
+      },
+      "openQueries": 9,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-042",
+      "studyId": "ST-002",
+      "name": "Vijayawada Neuro Institute",
+      "city": "Vijayawada",
+      "investigator": "Dr. Nisha Deshmukh",
+      "enrollment": {
+        "target": 112,
+        "enrolled": 86
+      },
+      "openQueries": 3,
+      "overdueVisits": 1,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-043",
+      "studyId": "ST-002",
+      "name": "Jodhpur Oncology Unit",
+      "city": "Jodhpur",
+      "investigator": "Dr. Pradeep Kulkarni",
+      "enrollment": {
+        "target": 45,
+        "enrolled": 7
+      },
+      "openQueries": 9,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-044",
+      "studyId": "ST-002",
+      "name": "Madurai Research Hospital",
+      "city": "Madurai",
+      "investigator": "Dr. Shalini Rao",
+      "enrollment": {
+        "target": 86,
+        "enrolled": 49
+      },
+      "openQueries": 7,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-045",
+      "studyId": "ST-002",
+      "name": "Raipur Clinical Institute",
+      "city": "Raipur",
+      "investigator": "Dr. Harish Nair",
+      "enrollment": {
+        "target": 89,
+        "enrolled": 42
+      },
+      "openQueries": 8,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-046",
+      "studyId": "ST-002",
+      "name": "Kota Neuro Institute",
+      "city": "Kota",
+      "investigator": "Dr. Kavita Iyer",
+      "enrollment": {
+        "target": 100,
+        "enrolled": 49
+      },
+      "openQueries": 3,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-047",
+      "studyId": "ST-002",
+      "name": "Chandigarh Trial Site",
+      "city": "Chandigarh",
+      "investigator": "Dr. Girish Menon",
+      "enrollment": {
+        "target": 112,
+        "enrolled": 64
+      },
+      "openQueries": 9,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-048",
+      "studyId": "ST-002",
+      "name": "Guwahati Immunology Center",
+      "city": "Guwahati",
+      "investigator": "Dr. Latha Pillai",
+      "enrollment": {
+        "target": 101,
+        "enrolled": 73
+      },
+      "openQueries": 2,
+      "overdueVisits": 6,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-049",
+      "studyId": "ST-002",
+      "name": "Solapur Cardiology Hub",
+      "city": "Solapur",
+      "investigator": "Dr. Satish Nambiar",
+      "enrollment": {
+        "target": 95,
+        "enrolled": 29
+      },
+      "openQueries": 4,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-050",
+      "studyId": "ST-002",
+      "name": "Hubli Neuro Institute",
+      "city": "Hubli",
+      "investigator": "Dr. Radha Krishnan",
+      "enrollment": {
+        "target": 57,
+        "enrolled": 52
+      },
+      "openQueries": 15,
+      "overdueVisits": 0,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-051",
+      "studyId": "ST-003",
+      "name": "Mysore Immunology Center",
+      "city": "Mysore",
+      "investigator": "Dr. Umesh Hegde",
+      "enrollment": {
+        "target": 52,
+        "enrolled": 37
+      },
+      "openQueries": 4,
+      "overdueVisits": 0,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-052",
+      "studyId": "ST-003",
+      "name": "Tiruchirappalli Research Hospital",
+      "city": "Tiruchirappalli",
+      "investigator": "Dr. Sandhya Bhat",
+      "enrollment": {
+        "target": 118,
+        "enrolled": 79
+      },
+      "openQueries": 3,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-053",
+      "studyId": "ST-003",
+      "name": "Bareilly Neuro Institute",
+      "city": "Bareilly",
+      "investigator": "Dr. Nagesh Pai",
+      "enrollment": {
+        "target": 78,
+        "enrolled": 66
+      },
+      "openQueries": 14,
+      "overdueVisits": 0,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-054",
+      "studyId": "ST-003",
+      "name": "Aligarh Medical College",
+      "city": "Aligarh",
+      "investigator": "Dr. Sudha Shetty",
+      "enrollment": {
+        "target": 73,
+        "enrolled": 44
+      },
+      "openQueries": 8,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-055",
+      "studyId": "ST-003",
+      "name": "Tiruppur Medical College",
+      "city": "Tiruppur",
+      "investigator": "Dr. Mahesh Kamath",
+      "enrollment": {
+        "target": 116,
+        "enrolled": 29
+      },
+      "openQueries": 4,
+      "overdueVisits": 9,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-056",
+      "studyId": "ST-003",
+      "name": "Gurgaon Research Hospital",
+      "city": "Gurgaon",
+      "investigator": "Dr. Prema Bhat",
+      "enrollment": {
+        "target": 44,
+        "enrolled": 13
+      },
+      "openQueries": 6,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-057",
+      "studyId": "ST-003",
+      "name": "Moradabad Cardiology Hub",
+      "city": "Moradabad",
+      "investigator": "Dr. Raghunath Shenoy",
+      "enrollment": {
+        "target": 79,
+        "enrolled": 35
+      },
+      "openQueries": 8,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-058",
+      "studyId": "ST-003",
+      "name": "Jalandhar Clinical Institute",
+      "city": "Jalandhar",
+      "investigator": "Dr. Vaishali Acharya",
+      "enrollment": {
+        "target": 69,
+        "enrolled": 26
+      },
+      "openQueries": 19,
+      "overdueVisits": 3,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-059",
+      "studyId": "ST-003",
+      "name": "Bhubaneswar Medical College",
+      "city": "Bhubaneswar",
+      "investigator": "Dr. Dinesh Bhandarkar",
+      "enrollment": {
+        "target": 119,
+        "enrolled": 102
+      },
+      "openQueries": 17,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-060",
+      "studyId": "ST-003",
+      "name": "Salem Neuro Institute",
+      "city": "Salem",
+      "investigator": "Dr. Rekha Shenoy",
+      "enrollment": {
+        "target": 101,
+        "enrolled": 11
+      },
+      "openQueries": 3,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-061",
+      "studyId": "ST-003",
+      "name": "Warangal Immunology Center",
+      "city": "Warangal",
+      "investigator": "Dr. Suresh Prabhu",
+      "enrollment": {
+        "target": 81,
+        "enrolled": 26
+      },
+      "openQueries": 7,
+      "overdueVisits": 3,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-062",
+      "studyId": "ST-003",
+      "name": "Guntur Neuro Institute",
+      "city": "Guntur",
+      "investigator": "Dr. Usha Nayak",
+      "enrollment": {
+        "target": 42,
+        "enrolled": 27
+      },
+      "openQueries": 3,
+      "overdueVisits": 2,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-063",
+      "studyId": "ST-003",
+      "name": "Bhiwandi Research Center",
+      "city": "Bhiwandi",
+      "investigator": "Dr. Prakash Kamat",
+      "enrollment": {
+        "target": 78,
+        "enrolled": 54
+      },
+      "openQueries": 11,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-064",
+      "studyId": "ST-003",
+      "name": "Saharanpur Neuro Institute",
+      "city": "Saharanpur",
+      "investigator": "Dr. Meera Bhat",
+      "enrollment": {
+        "target": 53,
+        "enrolled": 21
+      },
+      "openQueries": 6,
+      "overdueVisits": 9,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-065",
+      "studyId": "ST-003",
+      "name": "Gorakhpur Trial Site",
+      "city": "Gorakhpur",
+      "investigator": "Dr. Rajendra Hegde",
+      "enrollment": {
+        "target": 113,
+        "enrolled": 100
+      },
+      "openQueries": 21,
+      "overdueVisits": 6,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-066",
+      "studyId": "ST-003",
+      "name": "Bikaner Medical College",
+      "city": "Bikaner",
+      "investigator": "Dr. Asha Pai",
+      "enrollment": {
+        "target": 58,
+        "enrolled": 41
+      },
+      "openQueries": 0,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-067",
+      "studyId": "ST-003",
+      "name": "Amravati Clinical Institute",
+      "city": "Amravati",
+      "investigator": "Dr. Venkatesh Bhat",
+      "enrollment": {
+        "target": 93,
+        "enrolled": 87
+      },
+      "openQueries": 5,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-068",
+      "studyId": "ST-003",
+      "name": "Noida Medical College",
+      "city": "Noida",
+      "investigator": "Dr. Shobha Kamath",
+      "enrollment": {
+        "target": 48,
+        "enrolled": 16
+      },
+      "openQueries": 6,
+      "overdueVisits": 6,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-069",
+      "studyId": "ST-003",
+      "name": "Jamshedpur Medical College",
+      "city": "Jamshedpur",
+      "investigator": "Dr. Ganesh Nayak",
+      "enrollment": {
+        "target": 61,
+        "enrolled": 32
+      },
+      "openQueries": 9,
+      "overdueVisits": 0,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-070",
+      "studyId": "ST-003",
+      "name": "Bhilai Research Center",
+      "city": "Bhilai",
+      "investigator": "Dr. Lalita Bhat",
+      "enrollment": {
+        "target": 117,
+        "enrolled": 23
+      },
+      "openQueries": 13,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-071",
+      "studyId": "ST-003",
+      "name": "Cuttack Cardiology Hub",
+      "city": "Cuttack",
+      "investigator": "Dr. Subhash Hegde",
+      "enrollment": {
+        "target": 70,
+        "enrolled": 8
+      },
+      "openQueries": 9,
+      "overdueVisits": 3,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-072",
+      "studyId": "ST-003",
+      "name": "Firozabad Cardiology Hub",
+      "city": "Firozabad",
+      "investigator": "Dr. Vandana Shenoy",
+      "enrollment": {
+        "target": 79,
+        "enrolled": 26
+      },
+      "openQueries": 3,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-073",
+      "studyId": "ST-003",
+      "name": "Kochi Immunology Center",
+      "city": "Kochi",
+      "enrollment": {
+        "target": 110,
+        "enrolled": 72
+      },
+      "openQueries": 0,
+      "overdueVisits": 2,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-074",
+      "studyId": "ST-003",
+      "name": "Nellore Trial Site",
+      "city": "Nellore",
+      "enrollment": {
+        "target": 92,
+        "enrolled": 49
+      },
+      "openQueries": 22,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-075",
+      "studyId": "ST-003",
+      "name": "Bhavnagar Oncology Unit",
+      "city": "Bhavnagar",
+      "enrollment": {
+        "target": 113,
+        "enrolled": 92
+      },
+      "openQueries": 8,
+      "overdueVisits": 3,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-076",
+      "studyId": "ST-004",
+      "name": "Dehradun Immunology Center",
+      "city": "Dehradun",
+      "enrollment": {
+        "target": 67,
+        "enrolled": 48
+      },
+      "openQueries": 16,
+      "overdueVisits": 1,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-077",
+      "studyId": "ST-004",
+      "name": "Durgapur Oncology Unit",
+      "city": "Durgapur",
+      "enrollment": {
+        "target": 43,
+        "enrolled": 9
+      },
+      "openQueries": 13,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-078",
+      "studyId": "ST-004",
+      "name": "Asansol Medical College",
+      "city": "Asansol",
+      "enrollment": {
+        "target": 89,
+        "enrolled": 37
+      },
+      "openQueries": 9,
+      "overdueVisits": 0,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-079",
+      "studyId": "ST-004",
+      "name": "Rourkela Immunology Center",
+      "city": "Rourkela",
+      "enrollment": {
+        "target": 89,
+        "enrolled": 38
+      },
+      "openQueries": 2,
+      "overdueVisits": 6,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-080",
+      "studyId": "ST-004",
+      "name": "Nanded Oncology Unit",
+      "city": "Nanded",
+      "enrollment": {
+        "target": 47,
+        "enrolled": 7
+      },
+      "openQueries": 7,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-081",
+      "studyId": "ST-004",
+      "name": "Kolhapur Clinical Institute",
+      "city": "Kolhapur",
+      "enrollment": {
+        "target": 64,
+        "enrolled": 13
+      },
+      "openQueries": 13,
+      "overdueVisits": 0,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-082",
+      "studyId": "ST-004",
+      "name": "Ajmer Immunology Center",
+      "city": "Ajmer",
+      "enrollment": {
+        "target": 75,
+        "enrolled": 21
+      },
+      "openQueries": 6,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-083",
+      "studyId": "ST-004",
+      "name": "Akola Medical College",
+      "city": "Akola",
+      "enrollment": {
+        "target": 82,
+        "enrolled": 14
+      },
+      "openQueries": 18,
+      "overdueVisits": 7,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-084",
+      "studyId": "ST-004",
+      "name": "Gulbarga Oncology Unit",
+      "city": "Gulbarga",
+      "enrollment": {
+        "target": 93,
+        "enrolled": 29
+      },
+      "openQueries": 6,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-085",
+      "studyId": "ST-004",
+      "name": "Jamnagar Cardiology Hub",
+      "city": "Jamnagar",
+      "enrollment": {
+        "target": 74,
+        "enrolled": 23
+      },
+      "openQueries": 2,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-086",
+      "studyId": "ST-004",
+      "name": "Ujjain Immunology Center",
+      "city": "Ujjain",
+      "enrollment": {
+        "target": 114,
+        "enrolled": 18
+      },
+      "openQueries": 7,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-087",
+      "studyId": "ST-004",
+      "name": "Loni Immunology Center",
+      "city": "Loni",
+      "enrollment": {
+        "target": 57,
+        "enrolled": 33
+      },
+      "openQueries": 10,
+      "overdueVisits": 2,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-088",
+      "studyId": "ST-004",
+      "name": "Siliguri Research Center",
+      "city": "Siliguri",
+      "enrollment": {
+        "target": 53,
+        "enrolled": 7
+      },
+      "openQueries": 0,
+      "overdueVisits": 7,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-089",
+      "studyId": "ST-004",
+      "name": "Jhansi Research Hospital",
+      "city": "Jhansi",
+      "enrollment": {
+        "target": 116,
+        "enrolled": 101
+      },
+      "openQueries": 6,
+      "overdueVisits": 2,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-090",
+      "studyId": "ST-004",
+      "name": "Ulhasnagar Oncology Unit",
+      "city": "Ulhasnagar",
+      "enrollment": {
+        "target": 42,
+        "enrolled": 18
+      },
+      "openQueries": 6,
+      "overdueVisits": 0,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-091",
+      "studyId": "ST-004",
+      "name": "Jammu Clinical Institute",
+      "city": "Jammu",
+      "enrollment": {
+        "target": 86,
+        "enrolled": 30
+      },
+      "openQueries": 5,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-092",
+      "studyId": "ST-004",
+      "name": "Sangli Trial Site",
+      "city": "Sangli",
+      "enrollment": {
+        "target": 55,
+        "enrolled": 26
+      },
+      "openQueries": 8,
+      "overdueVisits": 1,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-093",
+      "studyId": "ST-004",
+      "name": "Mangalore Neuro Institute",
+      "city": "Mangalore",
+      "enrollment": {
+        "target": 47,
+        "enrolled": 20
+      },
+      "openQueries": 8,
+      "overdueVisits": 7,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-094",
+      "studyId": "ST-004",
+      "name": "Erode Research Hospital",
+      "city": "Erode",
+      "enrollment": {
+        "target": 68,
+        "enrolled": 38
+      },
+      "openQueries": 10,
+      "overdueVisits": 4,
+      "riskLevel": "Medium"
+    },
+    {
+      "id": "SITE-095",
+      "studyId": "ST-004",
+      "name": "Belgaum Research Center",
+      "city": "Belgaum",
+      "enrollment": {
+        "target": 44,
+        "enrolled": 13
+      },
+      "openQueries": 5,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-096",
+      "studyId": "ST-004",
+      "name": "Ambattur Trial Site",
+      "city": "Ambattur",
+      "enrollment": {
+        "target": 113,
+        "enrolled": 13
+      },
+      "openQueries": 1,
+      "overdueVisits": 10,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-097",
+      "studyId": "ST-004",
+      "name": "Tirunelveli Medical College",
+      "city": "Tirunelveli",
+      "enrollment": {
+        "target": 96,
+        "enrolled": 29
+      },
+      "openQueries": 0,
+      "overdueVisits": 4,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-098",
+      "studyId": "ST-004",
+      "name": "Malegaon Clinical Institute",
+      "city": "Malegaon",
+      "enrollment": {
+        "target": 116,
+        "enrolled": 96
+      },
+      "openQueries": 16,
+      "overdueVisits": 1,
+      "riskLevel": "Low"
+    },
+    {
+      "id": "SITE-099",
+      "studyId": "ST-004",
+      "name": "Gaya Clinical Institute",
+      "city": "Gaya",
+      "enrollment": {
+        "target": 118,
+        "enrolled": 53
+      },
+      "openQueries": 2,
+      "overdueVisits": 2,
+      "riskLevel": "High"
+    },
+    {
+      "id": "SITE-100",
+      "studyId": "ST-004",
+      "name": "Jalgaon Immunology Center",
+      "city": "Jalgaon",
+      "enrollment": {
+        "target": 113,
+        "enrolled": 107
+      },
+      "openQueries": 17,
+      "overdueVisits": 2,
+      "riskLevel": "Low"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-001",
+      "siteId": "SITE-001",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Mumbai Research Center. 16 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-02T15:48:00.000Z"
+    },
+    {
+      "id": "ISS-002",
+      "siteId": "SITE-002",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Pune Clinical Institute. 12 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-20T20:27:00.000Z"
+    },
+    {
+      "id": "ISS-003",
+      "siteId": "SITE-002",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Pune Clinical Institute. 18 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-17T22:32:00.000Z"
+    },
+    {
+      "id": "ISS-004",
+      "siteId": "SITE-002",
+      "title": "Enrollment Plateau",
+      "description": "Enrollment Plateau at Pune Clinical Institute. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-07T10:53:00.000Z"
+    },
+    {
+      "id": "ISS-005",
+      "siteId": "SITE-003",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Delhi Research Hospital. 12 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-12T04:46:00.000Z"
+    },
+    {
+      "id": "ISS-006",
+      "siteId": "SITE-004",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Bangalore Medical College. 9 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-24T13:46:00.000Z"
+    },
+    {
+      "id": "ISS-007",
+      "siteId": "SITE-004",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Bangalore Medical College. 5 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-06T05:10:00.000Z"
+    },
+    {
+      "id": "ISS-008",
+      "siteId": "SITE-005",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Chennai Neuro Institute. 11 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-10T03:11:00.000Z"
+    },
+    {
+      "id": "ISS-009",
+      "siteId": "SITE-006",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Hyderabad Brain Research. 22 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-10T07:07:00.000Z"
+    },
+    {
+      "id": "ISS-010",
+      "siteId": "SITE-006",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Hyderabad Brain Research. 4 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-19T23:36:00.000Z"
+    },
+    {
+      "id": "ISS-011",
+      "siteId": "SITE-006",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Hyderabad Brain Research. 22 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-05T11:59:00.000Z"
+    },
+    {
+      "id": "ISS-012",
+      "siteId": "SITE-008",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Ahmedabad Clinical Trials. 16 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-21T00:59:00.000Z"
+    },
+    {
+      "id": "ISS-013",
+      "siteId": "SITE-008",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Ahmedabad Clinical Trials. 3 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-16T19:58:00.000Z"
+    },
+    {
+      "id": "ISS-014",
+      "siteId": "SITE-008",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Ahmedabad Clinical Trials. 19 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-12T03:38:00.000Z"
+    },
+    {
+      "id": "ISS-015",
+      "siteId": "SITE-009",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Nagpur Oncology Unit. 14 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-20T14:40:00.000Z"
+    },
+    {
+      "id": "ISS-016",
+      "siteId": "SITE-009",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Nagpur Oncology Unit. 21 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-06T17:51:00.000Z"
+    },
+    {
+      "id": "ISS-017",
+      "siteId": "SITE-010",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Surat Cardiology Hub. 3 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-29T11:26:00.000Z"
+    },
+    {
+      "id": "ISS-018",
+      "siteId": "SITE-010",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Surat Cardiology Hub. 5 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-25T05:03:00.000Z"
+    },
+    {
+      "id": "ISS-019",
+      "siteId": "SITE-011",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Jaipur Oncology Unit. 14 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-20T04:59:00.000Z"
+    },
+    {
+      "id": "ISS-020",
+      "siteId": "SITE-012",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Lucknow Medical College. 18 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-13T05:35:00.000Z"
+    },
+    {
+      "id": "ISS-021",
+      "siteId": "SITE-012",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Lucknow Medical College. 19 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-07T10:16:00.000Z"
+    },
+    {
+      "id": "ISS-022",
+      "siteId": "SITE-013",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Kanpur Neuro Institute. 14 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-20T23:01:00.000Z"
+    },
+    {
+      "id": "ISS-023",
+      "siteId": "SITE-013",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Kanpur Neuro Institute. 19 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-10T11:17:00.000Z"
+    },
+    {
+      "id": "ISS-024",
+      "siteId": "SITE-013",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Kanpur Neuro Institute. 7 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-29T10:33:00.000Z"
+    },
+    {
+      "id": "ISS-025",
+      "siteId": "SITE-014",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Indore Trial Site. 12 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-17T23:03:00.000Z"
+    },
+    {
+      "id": "ISS-026",
+      "siteId": "SITE-014",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Indore Trial Site. 8 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-04T18:19:00.000Z"
+    },
+    {
+      "id": "ISS-027",
+      "siteId": "SITE-014",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Indore Trial Site. 10 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-12T05:51:00.000Z"
+    },
+    {
+      "id": "ISS-028",
+      "siteId": "SITE-015",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Thane Neuro Institute. 5 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-27T01:35:00.000Z"
+    },
+    {
+      "id": "ISS-029",
+      "siteId": "SITE-015",
+      "title": "Enrollment Plateau",
+      "description": "Enrollment Plateau at Thane Neuro Institute. 3 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-30T13:01:00.000Z"
+    },
+    {
+      "id": "ISS-030",
+      "siteId": "SITE-016",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Bhopal Oncology Unit. 18 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-11T20:38:00.000Z"
+    },
+    {
+      "id": "ISS-031",
+      "siteId": "SITE-016",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Bhopal Oncology Unit. 16 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-12T14:51:00.000Z"
+    },
+    {
+      "id": "ISS-032",
+      "siteId": "SITE-016",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Bhopal Oncology Unit. 3 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-08T18:43:00.000Z"
+    },
+    {
+      "id": "ISS-033",
+      "siteId": "SITE-017",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Visakhapatnam Neuro Institute. 21 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-08T14:43:00.000Z"
+    },
+    {
+      "id": "ISS-034",
+      "siteId": "SITE-017",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Visakhapatnam Neuro Institute. 19 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-21T17:00:00.000Z"
+    },
+    {
+      "id": "ISS-035",
+      "siteId": "SITE-017",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Visakhapatnam Neuro Institute. 19 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-21T04:36:00.000Z"
+    },
+    {
+      "id": "ISS-036",
+      "siteId": "SITE-018",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Pimpri Immunology Center. 12 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-16T14:07:00.000Z"
+    },
+    {
+      "id": "ISS-037",
+      "siteId": "SITE-018",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Pimpri Immunology Center. 14 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-01T10:53:00.000Z"
+    },
+    {
+      "id": "ISS-038",
+      "siteId": "SITE-018",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Pimpri Immunology Center. 9 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-03T08:27:00.000Z"
+    },
+    {
+      "id": "ISS-039",
+      "siteId": "SITE-019",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Patna Research Hospital. 20 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-02T02:10:00.000Z"
+    },
+    {
+      "id": "ISS-040",
+      "siteId": "SITE-019",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Patna Research Hospital. 12 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-16T11:21:00.000Z"
+    },
+    {
+      "id": "ISS-041",
+      "siteId": "SITE-020",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Vadodara Clinical Institute. 14 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T08:32:00.000Z"
+    },
+    {
+      "id": "ISS-042",
+      "siteId": "SITE-020",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Vadodara Clinical Institute. 21 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-06T09:59:00.000Z"
+    },
+    {
+      "id": "ISS-043",
+      "siteId": "SITE-021",
+      "title": "Protocol Deviation Cluster",
+      "description": "Protocol Deviation Cluster at Ghaziabad Immunology Center. 5 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-12T06:00:00.000Z"
+    },
+    {
+      "id": "ISS-044",
+      "siteId": "SITE-021",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Ghaziabad Immunology Center. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-08T01:51:00.000Z"
+    },
+    {
+      "id": "ISS-045",
+      "siteId": "SITE-022",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Ludhiana Clinical Institute. 9 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-19T08:54:00.000Z"
+    },
+    {
+      "id": "ISS-046",
+      "siteId": "SITE-022",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Ludhiana Clinical Institute. 15 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-19T17:57:00.000Z"
+    },
+    {
+      "id": "ISS-047",
+      "siteId": "SITE-023",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Agra Immunology Center. 15 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-22T04:45:00.000Z"
+    },
+    {
+      "id": "ISS-048",
+      "siteId": "SITE-023",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Agra Immunology Center. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-28T03:08:00.000Z"
+    },
+    {
+      "id": "ISS-049",
+      "siteId": "SITE-023",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Agra Immunology Center. 20 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-26T01:39:00.000Z"
+    },
+    {
+      "id": "ISS-050",
+      "siteId": "SITE-024",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Nashik Neuro Institute. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-03T01:13:00.000Z"
+    },
+    {
+      "id": "ISS-051",
+      "siteId": "SITE-024",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Nashik Neuro Institute. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T10:56:00.000Z"
+    },
+    {
+      "id": "ISS-052",
+      "siteId": "SITE-024",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Nashik Neuro Institute. 21 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-27T21:16:00.000Z"
+    },
+    {
+      "id": "ISS-053",
+      "siteId": "SITE-025",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Faridabad Trial Site. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-04T20:39:00.000Z"
+    },
+    {
+      "id": "ISS-054",
+      "siteId": "SITE-025",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Faridabad Trial Site. 14 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-15T05:53:00.000Z"
+    },
+    {
+      "id": "ISS-055",
+      "siteId": "SITE-025",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Faridabad Trial Site. 3 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-19T01:20:00.000Z"
+    },
+    {
+      "id": "ISS-056",
+      "siteId": "SITE-026",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Meerut Medical College. 9 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T22:23:00.000Z"
+    },
+    {
+      "id": "ISS-057",
+      "siteId": "SITE-026",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Meerut Medical College. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-10T11:00:00.000Z"
+    },
+    {
+      "id": "ISS-058",
+      "siteId": "SITE-027",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Rajkot Immunology Center. 14 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-01T03:23:00.000Z"
+    },
+    {
+      "id": "ISS-059",
+      "siteId": "SITE-027",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Rajkot Immunology Center. 10 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-03T10:47:00.000Z"
+    },
+    {
+      "id": "ISS-060",
+      "siteId": "SITE-028",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Kalyan Oncology Unit. 18 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-22T20:39:00.000Z"
+    },
+    {
+      "id": "ISS-061",
+      "siteId": "SITE-028",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Kalyan Oncology Unit. 5 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-03T22:25:00.000Z"
+    },
+    {
+      "id": "ISS-062",
+      "siteId": "SITE-029",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Vasai Trial Site. 18 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-03T10:02:00.000Z"
+    },
+    {
+      "id": "ISS-063",
+      "siteId": "SITE-029",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Vasai Trial Site. 21 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-29T19:04:00.000Z"
+    },
+    {
+      "id": "ISS-064",
+      "siteId": "SITE-030",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Varanasi Research Hospital. 22 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-13T05:42:00.000Z"
+    },
+    {
+      "id": "ISS-065",
+      "siteId": "SITE-030",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Varanasi Research Hospital. 9 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-19T01:56:00.000Z"
+    },
+    {
+      "id": "ISS-066",
+      "siteId": "SITE-030",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Varanasi Research Hospital. 6 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-24T10:27:00.000Z"
+    },
+    {
+      "id": "ISS-067",
+      "siteId": "SITE-032",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Aurangabad Research Hospital. 19 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-25T19:36:00.000Z"
+    },
+    {
+      "id": "ISS-068",
+      "siteId": "SITE-032",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Aurangabad Research Hospital. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-11T03:04:00.000Z"
+    },
+    {
+      "id": "ISS-069",
+      "siteId": "SITE-033",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Dhanbad Research Center. 15 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-08T00:03:00.000Z"
+    },
+    {
+      "id": "ISS-070",
+      "siteId": "SITE-034",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Amritsar Clinical Institute. 18 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-24T08:12:00.000Z"
+    },
+    {
+      "id": "ISS-071",
+      "siteId": "SITE-034",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Amritsar Clinical Institute. 4 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-21T12:26:00.000Z"
+    },
+    {
+      "id": "ISS-072",
+      "siteId": "SITE-035",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Navi Mumbai Research Hospital. 6 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-02T20:43:00.000Z"
+    },
+    {
+      "id": "ISS-073",
+      "siteId": "SITE-035",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Navi Mumbai Research Hospital. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-18T23:48:00.000Z"
+    },
+    {
+      "id": "ISS-074",
+      "siteId": "SITE-035",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Navi Mumbai Research Hospital. 22 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-03T18:14:00.000Z"
+    },
+    {
+      "id": "ISS-075",
+      "siteId": "SITE-036",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Allahabad Immunology Center. 4 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-16T06:45:00.000Z"
+    },
+    {
+      "id": "ISS-076",
+      "siteId": "SITE-036",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Allahabad Immunology Center. 5 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-04T01:22:00.000Z"
+    },
+    {
+      "id": "ISS-077",
+      "siteId": "SITE-037",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Ranchi Immunology Center. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-07T21:20:00.000Z"
+    },
+    {
+      "id": "ISS-078",
+      "siteId": "SITE-037",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Ranchi Immunology Center. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-16T12:18:00.000Z"
+    },
+    {
+      "id": "ISS-079",
+      "siteId": "SITE-038",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Howrah Research Center. 8 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-15T12:48:00.000Z"
+    },
+    {
+      "id": "ISS-080",
+      "siteId": "SITE-038",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Howrah Research Center. 19 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-11T13:39:00.000Z"
+    },
+    {
+      "id": "ISS-081",
+      "siteId": "SITE-038",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Howrah Research Center. 9 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-20T00:42:00.000Z"
+    },
+    {
+      "id": "ISS-082",
+      "siteId": "SITE-039",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Coimbatore Oncology Unit. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T17:14:00.000Z"
+    },
+    {
+      "id": "ISS-083",
+      "siteId": "SITE-040",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Jabalpur Clinical Institute. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-19T15:32:00.000Z"
+    },
+    {
+      "id": "ISS-084",
+      "siteId": "SITE-040",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Jabalpur Clinical Institute. 12 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-19T16:49:00.000Z"
+    },
+    {
+      "id": "ISS-085",
+      "siteId": "SITE-040",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Jabalpur Clinical Institute. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-13T10:31:00.000Z"
+    },
+    {
+      "id": "ISS-086",
+      "siteId": "SITE-041",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Gwalior Trial Site. 16 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-02T23:10:00.000Z"
+    },
+    {
+      "id": "ISS-087",
+      "siteId": "SITE-043",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Jodhpur Oncology Unit. 21 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-21T06:44:00.000Z"
+    },
+    {
+      "id": "ISS-088",
+      "siteId": "SITE-043",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Jodhpur Oncology Unit. 10 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-01T14:08:00.000Z"
+    },
+    {
+      "id": "ISS-089",
+      "siteId": "SITE-043",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Jodhpur Oncology Unit. 20 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T13:39:00.000Z"
+    },
+    {
+      "id": "ISS-090",
+      "siteId": "SITE-044",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Madurai Research Hospital. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-23T10:10:00.000Z"
+    },
+    {
+      "id": "ISS-091",
+      "siteId": "SITE-044",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Madurai Research Hospital. 13 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-11T20:03:00.000Z"
+    },
+    {
+      "id": "ISS-092",
+      "siteId": "SITE-045",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Raipur Clinical Institute. 3 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-10T13:50:00.000Z"
+    },
+    {
+      "id": "ISS-093",
+      "siteId": "SITE-045",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Raipur Clinical Institute. 9 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-09T13:22:00.000Z"
+    },
+    {
+      "id": "ISS-094",
+      "siteId": "SITE-046",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Kota Neuro Institute. 13 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-22T20:10:00.000Z"
+    },
+    {
+      "id": "ISS-095",
+      "siteId": "SITE-046",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Kota Neuro Institute. 15 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-26T02:41:00.000Z"
+    },
+    {
+      "id": "ISS-096",
+      "siteId": "SITE-047",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Chandigarh Trial Site. 15 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-06T10:14:00.000Z"
+    },
+    {
+      "id": "ISS-097",
+      "siteId": "SITE-047",
+      "title": "Enrollment Plateau",
+      "description": "Enrollment Plateau at Chandigarh Trial Site. 20 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-15T13:37:00.000Z"
+    },
+    {
+      "id": "ISS-098",
+      "siteId": "SITE-048",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Guwahati Immunology Center. 10 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-21T02:15:00.000Z"
+    },
+    {
+      "id": "ISS-099",
+      "siteId": "SITE-048",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Guwahati Immunology Center. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-08T15:57:00.000Z"
+    },
+    {
+      "id": "ISS-100",
+      "siteId": "SITE-048",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Guwahati Immunology Center. 7 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-26T09:27:00.000Z"
+    },
+    {
+      "id": "ISS-101",
+      "siteId": "SITE-049",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Solapur Cardiology Hub. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-01T05:53:00.000Z"
+    },
+    {
+      "id": "ISS-102",
+      "siteId": "SITE-049",
+      "title": "Protocol Deviation Cluster",
+      "description": "Protocol Deviation Cluster at Solapur Cardiology Hub. 14 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T18:54:00.000Z"
+    },
+    {
+      "id": "ISS-103",
+      "siteId": "SITE-049",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Solapur Cardiology Hub. 10 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-09T21:51:00.000Z"
+    },
+    {
+      "id": "ISS-104",
+      "siteId": "SITE-050",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Hubli Neuro Institute. 16 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-21T01:37:00.000Z"
+    },
+    {
+      "id": "ISS-105",
+      "siteId": "SITE-052",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Tiruchirappalli Research Hospital. 6 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-27T06:23:00.000Z"
+    },
+    {
+      "id": "ISS-106",
+      "siteId": "SITE-053",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Bareilly Neuro Institute. 22 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-13T03:34:00.000Z"
+    },
+    {
+      "id": "ISS-107",
+      "siteId": "SITE-054",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Aligarh Medical College. 12 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T17:05:00.000Z"
+    },
+    {
+      "id": "ISS-108",
+      "siteId": "SITE-054",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Aligarh Medical College. 10 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-30T17:08:00.000Z"
+    },
+    {
+      "id": "ISS-109",
+      "siteId": "SITE-055",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Tiruppur Medical College. 16 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-11T16:02:00.000Z"
+    },
+    {
+      "id": "ISS-110",
+      "siteId": "SITE-055",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Tiruppur Medical College. 9 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-25T13:31:00.000Z"
+    },
+    {
+      "id": "ISS-111",
+      "siteId": "SITE-056",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Gurgaon Research Hospital. 20 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T16:21:00.000Z"
+    },
+    {
+      "id": "ISS-112",
+      "siteId": "SITE-056",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Gurgaon Research Hospital. 6 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-01T04:33:00.000Z"
+    },
+    {
+      "id": "ISS-113",
+      "siteId": "SITE-056",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Gurgaon Research Hospital. 10 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-07T18:21:00.000Z"
+    },
+    {
+      "id": "ISS-114",
+      "siteId": "SITE-057",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Moradabad Cardiology Hub. 19 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-28T04:16:00.000Z"
+    },
+    {
+      "id": "ISS-115",
+      "siteId": "SITE-057",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Moradabad Cardiology Hub. 9 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-30T20:43:00.000Z"
+    },
+    {
+      "id": "ISS-116",
+      "siteId": "SITE-058",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Jalandhar Clinical Institute. 19 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-18T12:03:00.000Z"
+    },
+    {
+      "id": "ISS-117",
+      "siteId": "SITE-058",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Jalandhar Clinical Institute. 4 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-13T11:18:00.000Z"
+    },
+    {
+      "id": "ISS-118",
+      "siteId": "SITE-059",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Bhubaneswar Medical College. 10 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-03T22:05:00.000Z"
+    },
+    {
+      "id": "ISS-119",
+      "siteId": "SITE-059",
+      "title": "Enrollment Plateau",
+      "description": "Enrollment Plateau at Bhubaneswar Medical College. 3 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-03T17:02:00.000Z"
+    },
+    {
+      "id": "ISS-120",
+      "siteId": "SITE-060",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Salem Neuro Institute. 18 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-15T22:09:00.000Z"
+    },
+    {
+      "id": "ISS-121",
+      "siteId": "SITE-060",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Salem Neuro Institute. 20 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-13T04:31:00.000Z"
+    },
+    {
+      "id": "ISS-122",
+      "siteId": "SITE-060",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Salem Neuro Institute. 20 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-24T18:48:00.000Z"
+    },
+    {
+      "id": "ISS-123",
+      "siteId": "SITE-061",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Warangal Immunology Center. 15 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-13T23:08:00.000Z"
+    },
+    {
+      "id": "ISS-124",
+      "siteId": "SITE-061",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Warangal Immunology Center. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-27T11:27:00.000Z"
+    },
+    {
+      "id": "ISS-125",
+      "siteId": "SITE-061",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Warangal Immunology Center. 7 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-30T12:30:00.000Z"
+    },
+    {
+      "id": "ISS-126",
+      "siteId": "SITE-062",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Guntur Neuro Institute. 7 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-28T23:02:00.000Z"
+    },
+    {
+      "id": "ISS-127",
+      "siteId": "SITE-063",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Bhiwandi Research Center. 4 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-07T10:54:00.000Z"
+    },
+    {
+      "id": "ISS-128",
+      "siteId": "SITE-064",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Saharanpur Neuro Institute. 22 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-28T09:13:00.000Z"
+    },
+    {
+      "id": "ISS-129",
+      "siteId": "SITE-064",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Saharanpur Neuro Institute. 10 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T02:49:00.000Z"
+    },
+    {
+      "id": "ISS-130",
+      "siteId": "SITE-065",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Gorakhpur Trial Site. 16 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-26T21:39:00.000Z"
+    },
+    {
+      "id": "ISS-131",
+      "siteId": "SITE-065",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Gorakhpur Trial Site. 22 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-05T05:59:00.000Z"
+    },
+    {
+      "id": "ISS-132",
+      "siteId": "SITE-066",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Bikaner Medical College. 16 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-10T17:33:00.000Z"
+    },
+    {
+      "id": "ISS-133",
+      "siteId": "SITE-066",
+      "title": "Enrollment Plateau",
+      "description": "Enrollment Plateau at Bikaner Medical College. 5 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-02T15:50:00.000Z"
+    },
+    {
+      "id": "ISS-134",
+      "siteId": "SITE-066",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Bikaner Medical College. 8 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-29T02:30:00.000Z"
+    },
+    {
+      "id": "ISS-135",
+      "siteId": "SITE-067",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Amravati Clinical Institute. 19 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-28T15:43:00.000Z"
+    },
+    {
+      "id": "ISS-136",
+      "siteId": "SITE-068",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Noida Medical College. 14 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-14T03:53:00.000Z"
+    },
+    {
+      "id": "ISS-137",
+      "siteId": "SITE-068",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Noida Medical College. 21 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-06T11:40:00.000Z"
+    },
+    {
+      "id": "ISS-138",
+      "siteId": "SITE-068",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Noida Medical College. 11 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-03T10:17:00.000Z"
+    },
+    {
+      "id": "ISS-139",
+      "siteId": "SITE-069",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Jamshedpur Medical College. 21 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-15T18:13:00.000Z"
+    },
+    {
+      "id": "ISS-140",
+      "siteId": "SITE-069",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Jamshedpur Medical College. 10 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-10T23:47:00.000Z"
+    },
+    {
+      "id": "ISS-141",
+      "siteId": "SITE-070",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Bhilai Research Center. 17 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T02:36:00.000Z"
+    },
+    {
+      "id": "ISS-142",
+      "siteId": "SITE-070",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Bhilai Research Center. 12 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-22T13:38:00.000Z"
+    },
+    {
+      "id": "ISS-143",
+      "siteId": "SITE-071",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Cuttack Cardiology Hub. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-13T15:34:00.000Z"
+    },
+    {
+      "id": "ISS-144",
+      "siteId": "SITE-071",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Cuttack Cardiology Hub. 4 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-05T11:01:00.000Z"
+    },
+    {
+      "id": "ISS-145",
+      "siteId": "SITE-071",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Cuttack Cardiology Hub. 16 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-17T23:32:00.000Z"
+    },
+    {
+      "id": "ISS-146",
+      "siteId": "SITE-072",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Firozabad Cardiology Hub. 15 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-30T06:20:00.000Z"
+    },
+    {
+      "id": "ISS-147",
+      "siteId": "SITE-072",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Firozabad Cardiology Hub. 19 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-19T03:54:00.000Z"
+    },
+    {
+      "id": "ISS-148",
+      "siteId": "SITE-072",
+      "title": "Protocol Deviation Cluster",
+      "description": "Protocol Deviation Cluster at Firozabad Cardiology Hub. 10 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-01T00:34:00.000Z"
+    },
+    {
+      "id": "ISS-149",
+      "siteId": "SITE-073",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Kochi Immunology Center. 22 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-28T03:23:00.000Z"
+    },
+    {
+      "id": "ISS-150",
+      "siteId": "SITE-074",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Nellore Trial Site. 11 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-02T22:36:00.000Z"
+    },
+    {
+      "id": "ISS-151",
+      "siteId": "SITE-074",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Nellore Trial Site. 5 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-04T21:56:00.000Z"
+    },
+    {
+      "id": "ISS-152",
+      "siteId": "SITE-075",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Bhavnagar Oncology Unit. 3 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-09T09:11:00.000Z"
+    },
+    {
+      "id": "ISS-153",
+      "siteId": "SITE-077",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Durgapur Oncology Unit. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-08T11:24:00.000Z"
+    },
+    {
+      "id": "ISS-154",
+      "siteId": "SITE-077",
+      "title": "Protocol Deviation Cluster",
+      "description": "Protocol Deviation Cluster at Durgapur Oncology Unit. 15 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-15T09:34:00.000Z"
+    },
+    {
+      "id": "ISS-155",
+      "siteId": "SITE-077",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Durgapur Oncology Unit. 19 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-02T15:46:00.000Z"
+    },
+    {
+      "id": "ISS-156",
+      "siteId": "SITE-078",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Asansol Medical College. 9 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-02T07:42:00.000Z"
+    },
+    {
+      "id": "ISS-157",
+      "siteId": "SITE-078",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Asansol Medical College. 13 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-06T07:15:00.000Z"
+    },
+    {
+      "id": "ISS-158",
+      "siteId": "SITE-078",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Asansol Medical College. 19 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-16T09:24:00.000Z"
+    },
+    {
+      "id": "ISS-159",
+      "siteId": "SITE-079",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Rourkela Immunology Center. 7 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-26T11:33:00.000Z"
+    },
+    {
+      "id": "ISS-160",
+      "siteId": "SITE-079",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Rourkela Immunology Center. 15 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-26T04:54:00.000Z"
+    },
+    {
+      "id": "ISS-161",
+      "siteId": "SITE-079",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Rourkela Immunology Center. 21 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-26T07:46:00.000Z"
+    },
+    {
+      "id": "ISS-162",
+      "siteId": "SITE-080",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Nanded Oncology Unit. 21 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-24T04:30:00.000Z"
+    },
+    {
+      "id": "ISS-163",
+      "siteId": "SITE-080",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Nanded Oncology Unit. 4 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-24T04:42:00.000Z"
+    },
+    {
+      "id": "ISS-164",
+      "siteId": "SITE-080",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Nanded Oncology Unit. 12 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-28T18:47:00.000Z"
+    },
+    {
+      "id": "ISS-165",
+      "siteId": "SITE-081",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Kolhapur Clinical Institute. 14 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-26T12:01:00.000Z"
+    },
+    {
+      "id": "ISS-166",
+      "siteId": "SITE-081",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Kolhapur Clinical Institute. 22 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-17T14:10:00.000Z"
+    },
+    {
+      "id": "ISS-167",
+      "siteId": "SITE-081",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Kolhapur Clinical Institute. 12 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-10T23:52:00.000Z"
+    },
+    {
+      "id": "ISS-168",
+      "siteId": "SITE-082",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Ajmer Immunology Center. 13 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T08:36:00.000Z"
+    },
+    {
+      "id": "ISS-169",
+      "siteId": "SITE-082",
+      "title": "Critical Enrollment Shortfall",
+      "description": "Critical Enrollment Shortfall at Ajmer Immunology Center. 15 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-26T15:53:00.000Z"
+    },
+    {
+      "id": "ISS-170",
+      "siteId": "SITE-083",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Akola Medical College. 11 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-14T11:18:00.000Z"
+    },
+    {
+      "id": "ISS-171",
+      "siteId": "SITE-083",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Akola Medical College. 19 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-05T13:43:00.000Z"
+    },
+    {
+      "id": "ISS-172",
+      "siteId": "SITE-083",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Akola Medical College. 20 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-22T07:36:00.000Z"
+    },
+    {
+      "id": "ISS-173",
+      "siteId": "SITE-084",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Gulbarga Oncology Unit. 12 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-29T10:17:00.000Z"
+    },
+    {
+      "id": "ISS-174",
+      "siteId": "SITE-084",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Gulbarga Oncology Unit. 4 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-28T20:29:00.000Z"
+    },
+    {
+      "id": "ISS-175",
+      "siteId": "SITE-085",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Jamnagar Cardiology Hub. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-06T08:13:00.000Z"
+    },
+    {
+      "id": "ISS-176",
+      "siteId": "SITE-085",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Jamnagar Cardiology Hub. 22 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-09T07:28:00.000Z"
+    },
+    {
+      "id": "ISS-177",
+      "siteId": "SITE-086",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Ujjain Immunology Center. 7 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-16T00:20:00.000Z"
+    },
+    {
+      "id": "ISS-178",
+      "siteId": "SITE-086",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Ujjain Immunology Center. 15 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-15T06:21:00.000Z"
+    },
+    {
+      "id": "ISS-179",
+      "siteId": "SITE-087",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Loni Immunology Center. 6 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-25T07:52:00.000Z"
+    },
+    {
+      "id": "ISS-180",
+      "siteId": "SITE-088",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Siliguri Research Center. 13 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-10T01:09:00.000Z"
+    },
+    {
+      "id": "ISS-181",
+      "siteId": "SITE-088",
+      "title": "Enrollment Plateau",
+      "description": "Enrollment Plateau at Siliguri Research Center. 10 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-05T05:05:00.000Z"
+    },
+    {
+      "id": "ISS-182",
+      "siteId": "SITE-088",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Siliguri Research Center. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-11T06:20:00.000Z"
+    },
+    {
+      "id": "ISS-183",
+      "siteId": "SITE-089",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Jhansi Research Hospital. 21 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T17:46:00.000Z"
+    },
+    {
+      "id": "ISS-184",
+      "siteId": "SITE-090",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Ulhasnagar Oncology Unit. 18 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-06T02:34:00.000Z"
+    },
+    {
+      "id": "ISS-185",
+      "siteId": "SITE-090",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Ulhasnagar Oncology Unit. 3 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-20T08:59:00.000Z"
+    },
+    {
+      "id": "ISS-186",
+      "siteId": "SITE-091",
+      "title": "Unresolved Query Accumulation",
+      "description": "Unresolved Query Accumulation at Jammu Clinical Institute. 21 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T23:27:00.000Z"
+    },
+    {
+      "id": "ISS-187",
+      "siteId": "SITE-091",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Jammu Clinical Institute. 12 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-21T13:01:00.000Z"
+    },
+    {
+      "id": "ISS-188",
+      "siteId": "SITE-091",
+      "title": "Screening Failure Spike",
+      "description": "Screening Failure Spike at Jammu Clinical Institute. 17 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-27T23:53:00.000Z"
+    },
+    {
+      "id": "ISS-189",
+      "siteId": "SITE-092",
+      "title": "Consent Form Delays",
+      "description": "Consent Form Delays at Sangli Trial Site. 8 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-07T21:42:00.000Z"
+    },
+    {
+      "id": "ISS-190",
+      "siteId": "SITE-092",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Sangli Trial Site. 16 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-28T19:25:00.000Z"
+    },
+    {
+      "id": "ISS-191",
+      "siteId": "SITE-093",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Mangalore Neuro Institute. 10 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-21T15:12:00.000Z"
+    },
+    {
+      "id": "ISS-192",
+      "siteId": "SITE-093",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Mangalore Neuro Institute. 12 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-10T21:33:00.000Z"
+    },
+    {
+      "id": "ISS-193",
+      "siteId": "SITE-093",
+      "title": "Critical Visit Window Misses",
+      "description": "Critical Visit Window Misses at Mangalore Neuro Institute. 19 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-13T16:55:00.000Z"
+    },
+    {
+      "id": "ISS-194",
+      "siteId": "SITE-094",
+      "title": "Data Query Backlog",
+      "description": "Data Query Backlog at Erode Research Hospital. 7 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-12T15:27:00.000Z"
+    },
+    {
+      "id": "ISS-195",
+      "siteId": "SITE-095",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Belgaum Research Center. 19 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-09T21:55:00.000Z"
+    },
+    {
+      "id": "ISS-196",
+      "siteId": "SITE-095",
+      "title": "Recruitment Site Closure Risk",
+      "description": "Recruitment Site Closure Risk at Belgaum Research Center. 22 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-16T07:29:00.000Z"
+    },
+    {
+      "id": "ISS-197",
+      "siteId": "SITE-096",
+      "title": "Delayed Site Reporting",
+      "description": "Delayed Site Reporting at Ambattur Trial Site. 8 items pending sponsor review.",
+      "type": "Enrollment",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-24T01:18:00.000Z"
+    },
+    {
+      "id": "ISS-198",
+      "siteId": "SITE-096",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Ambattur Trial Site. 15 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-16T05:06:00.000Z"
+    },
+    {
+      "id": "ISS-199",
+      "siteId": "SITE-096",
+      "title": "Missed Visit Pattern",
+      "description": "Missed Visit Pattern at Ambattur Trial Site. 12 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-30T20:48:00.000Z"
+    },
+    {
+      "id": "ISS-200",
+      "siteId": "SITE-097",
+      "title": "Source Document Discrepancies",
+      "description": "Source Document Discrepancies at Tirunelveli Medical College. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-23T00:10:00.000Z"
+    },
+    {
+      "id": "ISS-201",
+      "siteId": "SITE-097",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Tirunelveli Medical College. 17 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-17T15:11:00.000Z"
+    },
+    {
+      "id": "ISS-202",
+      "siteId": "SITE-098",
+      "title": "Data Integrity Concerns",
+      "description": "Data Integrity Concerns at Malegaon Clinical Institute. 17 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-25T02:29:00.000Z"
+    },
+    {
+      "id": "ISS-203",
+      "siteId": "SITE-099",
+      "title": "Overdue Visit Crisis",
+      "description": "Overdue Visit Crisis at Gaya Clinical Institute. 5 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "High",
+      "status": "Open",
+      "createdAt": "2026-11-26T12:46:00.000Z"
+    },
+    {
+      "id": "ISS-204",
+      "siteId": "SITE-099",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Gaya Clinical Institute. 8 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-22T21:53:00.000Z"
+    },
+    {
+      "id": "ISS-205",
+      "siteId": "SITE-099",
+      "title": "Overdue Visit Follow-up",
+      "description": "Overdue Visit Follow-up at Gaya Clinical Institute. 21 items pending sponsor review.",
+      "type": "Visit",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-22T12:57:00.000Z"
+    },
+    {
+      "id": "ISS-206",
+      "siteId": "SITE-100",
+      "title": "CRF Completion Delays",
+      "description": "CRF Completion Delays at Jalgaon Immunology Center. 20 items pending sponsor review.",
+      "type": "Data Query",
+      "severity": "Medium",
+      "status": "Open",
+      "createdAt": "2026-11-02T12:27:00.000Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ACT-001",
+      "siteId": "SITE-001",
+      "issueId": "ISS-001",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-02T15:48:00.000Z"
+    },
+    {
+      "id": "ACT-002",
+      "siteId": "SITE-002",
+      "issueId": "ISS-002",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-20T20:27:00.000Z"
+    },
+    {
+      "id": "ACT-003",
+      "siteId": "SITE-002",
+      "issueId": "ISS-003",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-17T22:32:00.000Z"
+    },
+    {
+      "id": "ACT-004",
+      "siteId": "SITE-002",
+      "issueId": "ISS-004",
+      "action": "Issue Created",
+      "description": "Enrollment Plateau issue opened",
+      "timestamp": "2026-11-07T10:53:00.000Z"
+    },
+    {
+      "id": "ACT-005",
+      "siteId": "SITE-003",
+      "issueId": "ISS-005",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-12T04:46:00.000Z"
+    },
+    {
+      "id": "ACT-006",
+      "siteId": "SITE-004",
+      "issueId": "ISS-006",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-24T13:46:00.000Z"
+    },
+    {
+      "id": "ACT-007",
+      "siteId": "SITE-004",
+      "issueId": "ISS-007",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-06T05:10:00.000Z"
+    },
+    {
+      "id": "ACT-008",
+      "siteId": "SITE-005",
+      "issueId": "ISS-008",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-10T03:11:00.000Z"
+    },
+    {
+      "id": "ACT-009",
+      "siteId": "SITE-006",
+      "issueId": "ISS-009",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-10T07:07:00.000Z"
+    },
+    {
+      "id": "ACT-010",
+      "siteId": "SITE-006",
+      "issueId": "ISS-010",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-19T23:36:00.000Z"
+    },
+    {
+      "id": "ACT-011",
+      "siteId": "SITE-006",
+      "issueId": "ISS-011",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-05T11:59:00.000Z"
+    },
+    {
+      "id": "ACT-012",
+      "siteId": "SITE-008",
+      "issueId": "ISS-012",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-21T00:59:00.000Z"
+    },
+    {
+      "id": "ACT-013",
+      "siteId": "SITE-008",
+      "issueId": "ISS-013",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-16T19:58:00.000Z"
+    },
+    {
+      "id": "ACT-014",
+      "siteId": "SITE-008",
+      "issueId": "ISS-014",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-12T03:38:00.000Z"
+    },
+    {
+      "id": "ACT-015",
+      "siteId": "SITE-009",
+      "issueId": "ISS-015",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-20T14:40:00.000Z"
+    },
+    {
+      "id": "ACT-016",
+      "siteId": "SITE-009",
+      "issueId": "ISS-016",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-06T17:51:00.000Z"
+    },
+    {
+      "id": "ACT-017",
+      "siteId": "SITE-010",
+      "issueId": "ISS-017",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-29T11:26:00.000Z"
+    },
+    {
+      "id": "ACT-018",
+      "siteId": "SITE-010",
+      "issueId": "ISS-018",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-25T05:03:00.000Z"
+    },
+    {
+      "id": "ACT-019",
+      "siteId": "SITE-011",
+      "issueId": "ISS-019",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-20T04:59:00.000Z"
+    },
+    {
+      "id": "ACT-020",
+      "siteId": "SITE-012",
+      "issueId": "ISS-020",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-13T05:35:00.000Z"
+    },
+    {
+      "id": "ACT-021",
+      "siteId": "SITE-012",
+      "issueId": "ISS-021",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-07T10:16:00.000Z"
+    },
+    {
+      "id": "ACT-022",
+      "siteId": "SITE-013",
+      "issueId": "ISS-022",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-20T23:01:00.000Z"
+    },
+    {
+      "id": "ACT-023",
+      "siteId": "SITE-013",
+      "issueId": "ISS-023",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-10T11:17:00.000Z"
+    },
+    {
+      "id": "ACT-024",
+      "siteId": "SITE-013",
+      "issueId": "ISS-024",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-29T10:33:00.000Z"
+    },
+    {
+      "id": "ACT-025",
+      "siteId": "SITE-014",
+      "issueId": "ISS-025",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-17T23:03:00.000Z"
+    },
+    {
+      "id": "ACT-026",
+      "siteId": "SITE-014",
+      "issueId": "ISS-026",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-04T18:19:00.000Z"
+    },
+    {
+      "id": "ACT-027",
+      "siteId": "SITE-014",
+      "issueId": "ISS-027",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-12T05:51:00.000Z"
+    },
+    {
+      "id": "ACT-028",
+      "siteId": "SITE-015",
+      "issueId": "ISS-028",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-27T01:35:00.000Z"
+    },
+    {
+      "id": "ACT-029",
+      "siteId": "SITE-015",
+      "issueId": "ISS-029",
+      "action": "Issue Created",
+      "description": "Enrollment Plateau issue opened",
+      "timestamp": "2026-11-30T13:01:00.000Z"
+    },
+    {
+      "id": "ACT-030",
+      "siteId": "SITE-016",
+      "issueId": "ISS-030",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-11T20:38:00.000Z"
+    },
+    {
+      "id": "ACT-031",
+      "siteId": "SITE-016",
+      "issueId": "ISS-031",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-12T14:51:00.000Z"
+    },
+    {
+      "id": "ACT-032",
+      "siteId": "SITE-016",
+      "issueId": "ISS-032",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-08T18:43:00.000Z"
+    },
+    {
+      "id": "ACT-033",
+      "siteId": "SITE-017",
+      "issueId": "ISS-033",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-08T14:43:00.000Z"
+    },
+    {
+      "id": "ACT-034",
+      "siteId": "SITE-017",
+      "issueId": "ISS-034",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-21T17:00:00.000Z"
+    },
+    {
+      "id": "ACT-035",
+      "siteId": "SITE-017",
+      "issueId": "ISS-035",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-21T04:36:00.000Z"
+    },
+    {
+      "id": "ACT-036",
+      "siteId": "SITE-018",
+      "issueId": "ISS-036",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-16T14:07:00.000Z"
+    },
+    {
+      "id": "ACT-037",
+      "siteId": "SITE-018",
+      "issueId": "ISS-037",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-01T10:53:00.000Z"
+    },
+    {
+      "id": "ACT-038",
+      "siteId": "SITE-018",
+      "issueId": "ISS-038",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-03T08:27:00.000Z"
+    },
+    {
+      "id": "ACT-039",
+      "siteId": "SITE-019",
+      "issueId": "ISS-039",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-02T02:10:00.000Z"
+    },
+    {
+      "id": "ACT-040",
+      "siteId": "SITE-019",
+      "issueId": "ISS-040",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-16T11:21:00.000Z"
+    },
+    {
+      "id": "ACT-041",
+      "siteId": "SITE-020",
+      "issueId": "ISS-041",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-24T08:32:00.000Z"
+    },
+    {
+      "id": "ACT-042",
+      "siteId": "SITE-020",
+      "issueId": "ISS-042",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-06T09:59:00.000Z"
+    },
+    {
+      "id": "ACT-043",
+      "siteId": "SITE-021",
+      "issueId": "ISS-043",
+      "action": "Issue Created",
+      "description": "Protocol Deviation Cluster issue opened",
+      "timestamp": "2026-11-12T06:00:00.000Z"
+    },
+    {
+      "id": "ACT-044",
+      "siteId": "SITE-021",
+      "issueId": "ISS-044",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-08T01:51:00.000Z"
+    },
+    {
+      "id": "ACT-045",
+      "siteId": "SITE-022",
+      "issueId": "ISS-045",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-19T08:54:00.000Z"
+    },
+    {
+      "id": "ACT-046",
+      "siteId": "SITE-022",
+      "issueId": "ISS-046",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-19T17:57:00.000Z"
+    },
+    {
+      "id": "ACT-047",
+      "siteId": "SITE-023",
+      "issueId": "ISS-047",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-22T04:45:00.000Z"
+    },
+    {
+      "id": "ACT-048",
+      "siteId": "SITE-023",
+      "issueId": "ISS-048",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-28T03:08:00.000Z"
+    },
+    {
+      "id": "ACT-049",
+      "siteId": "SITE-023",
+      "issueId": "ISS-049",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-26T01:39:00.000Z"
+    },
+    {
+      "id": "ACT-050",
+      "siteId": "SITE-024",
+      "issueId": "ISS-050",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-03T01:13:00.000Z"
+    },
+    {
+      "id": "ACT-051",
+      "siteId": "SITE-024",
+      "issueId": "ISS-051",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-11T10:56:00.000Z"
+    },
+    {
+      "id": "ACT-052",
+      "siteId": "SITE-024",
+      "issueId": "ISS-052",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-27T21:16:00.000Z"
+    },
+    {
+      "id": "ACT-053",
+      "siteId": "SITE-025",
+      "issueId": "ISS-053",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-04T20:39:00.000Z"
+    },
+    {
+      "id": "ACT-054",
+      "siteId": "SITE-025",
+      "issueId": "ISS-054",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-15T05:53:00.000Z"
+    },
+    {
+      "id": "ACT-055",
+      "siteId": "SITE-025",
+      "issueId": "ISS-055",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-19T01:20:00.000Z"
+    },
+    {
+      "id": "ACT-056",
+      "siteId": "SITE-026",
+      "issueId": "ISS-056",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-24T22:23:00.000Z"
+    },
+    {
+      "id": "ACT-057",
+      "siteId": "SITE-026",
+      "issueId": "ISS-057",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-10T11:00:00.000Z"
+    },
+    {
+      "id": "ACT-058",
+      "siteId": "SITE-027",
+      "issueId": "ISS-058",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-01T03:23:00.000Z"
+    },
+    {
+      "id": "ACT-059",
+      "siteId": "SITE-027",
+      "issueId": "ISS-059",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-03T10:47:00.000Z"
+    },
+    {
+      "id": "ACT-060",
+      "siteId": "SITE-028",
+      "issueId": "ISS-060",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-22T20:39:00.000Z"
+    },
+    {
+      "id": "ACT-061",
+      "siteId": "SITE-028",
+      "issueId": "ISS-061",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-03T22:25:00.000Z"
+    },
+    {
+      "id": "ACT-062",
+      "siteId": "SITE-029",
+      "issueId": "ISS-062",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-03T10:02:00.000Z"
+    },
+    {
+      "id": "ACT-063",
+      "siteId": "SITE-029",
+      "issueId": "ISS-063",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-29T19:04:00.000Z"
+    },
+    {
+      "id": "ACT-064",
+      "siteId": "SITE-030",
+      "issueId": "ISS-064",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-13T05:42:00.000Z"
+    },
+    {
+      "id": "ACT-065",
+      "siteId": "SITE-030",
+      "issueId": "ISS-065",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-19T01:56:00.000Z"
+    },
+    {
+      "id": "ACT-066",
+      "siteId": "SITE-030",
+      "issueId": "ISS-066",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-24T10:27:00.000Z"
+    },
+    {
+      "id": "ACT-067",
+      "siteId": "SITE-032",
+      "issueId": "ISS-067",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-25T19:36:00.000Z"
+    },
+    {
+      "id": "ACT-068",
+      "siteId": "SITE-032",
+      "issueId": "ISS-068",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-11T03:04:00.000Z"
+    },
+    {
+      "id": "ACT-069",
+      "siteId": "SITE-033",
+      "issueId": "ISS-069",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-08T00:03:00.000Z"
+    },
+    {
+      "id": "ACT-070",
+      "siteId": "SITE-034",
+      "issueId": "ISS-070",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-24T08:12:00.000Z"
+    },
+    {
+      "id": "ACT-071",
+      "siteId": "SITE-034",
+      "issueId": "ISS-071",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-21T12:26:00.000Z"
+    },
+    {
+      "id": "ACT-072",
+      "siteId": "SITE-035",
+      "issueId": "ISS-072",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-02T20:43:00.000Z"
+    },
+    {
+      "id": "ACT-073",
+      "siteId": "SITE-035",
+      "issueId": "ISS-073",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-18T23:48:00.000Z"
+    },
+    {
+      "id": "ACT-074",
+      "siteId": "SITE-035",
+      "issueId": "ISS-074",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-03T18:14:00.000Z"
+    },
+    {
+      "id": "ACT-075",
+      "siteId": "SITE-036",
+      "issueId": "ISS-075",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-16T06:45:00.000Z"
+    },
+    {
+      "id": "ACT-076",
+      "siteId": "SITE-036",
+      "issueId": "ISS-076",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-04T01:22:00.000Z"
+    },
+    {
+      "id": "ACT-077",
+      "siteId": "SITE-037",
+      "issueId": "ISS-077",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-07T21:20:00.000Z"
+    },
+    {
+      "id": "ACT-078",
+      "siteId": "SITE-037",
+      "issueId": "ISS-078",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-16T12:18:00.000Z"
+    },
+    {
+      "id": "ACT-079",
+      "siteId": "SITE-038",
+      "issueId": "ISS-079",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-15T12:48:00.000Z"
+    },
+    {
+      "id": "ACT-080",
+      "siteId": "SITE-038",
+      "issueId": "ISS-080",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-11T13:39:00.000Z"
+    },
+    {
+      "id": "ACT-081",
+      "siteId": "SITE-038",
+      "issueId": "ISS-081",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-20T00:42:00.000Z"
+    },
+    {
+      "id": "ACT-082",
+      "siteId": "SITE-039",
+      "issueId": "ISS-082",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-11T17:14:00.000Z"
+    },
+    {
+      "id": "ACT-083",
+      "siteId": "SITE-040",
+      "issueId": "ISS-083",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-19T15:32:00.000Z"
+    },
+    {
+      "id": "ACT-084",
+      "siteId": "SITE-040",
+      "issueId": "ISS-084",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-19T16:49:00.000Z"
+    },
+    {
+      "id": "ACT-085",
+      "siteId": "SITE-040",
+      "issueId": "ISS-085",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-13T10:31:00.000Z"
+    },
+    {
+      "id": "ACT-086",
+      "siteId": "SITE-041",
+      "issueId": "ISS-086",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-02T23:10:00.000Z"
+    },
+    {
+      "id": "ACT-087",
+      "siteId": "SITE-043",
+      "issueId": "ISS-087",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-21T06:44:00.000Z"
+    },
+    {
+      "id": "ACT-088",
+      "siteId": "SITE-043",
+      "issueId": "ISS-088",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-01T14:08:00.000Z"
+    },
+    {
+      "id": "ACT-089",
+      "siteId": "SITE-043",
+      "issueId": "ISS-089",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-24T13:39:00.000Z"
+    },
+    {
+      "id": "ACT-090",
+      "siteId": "SITE-044",
+      "issueId": "ISS-090",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-23T10:10:00.000Z"
+    },
+    {
+      "id": "ACT-091",
+      "siteId": "SITE-044",
+      "issueId": "ISS-091",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-11T20:03:00.000Z"
+    },
+    {
+      "id": "ACT-092",
+      "siteId": "SITE-045",
+      "issueId": "ISS-092",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-10T13:50:00.000Z"
+    },
+    {
+      "id": "ACT-093",
+      "siteId": "SITE-045",
+      "issueId": "ISS-093",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-09T13:22:00.000Z"
+    },
+    {
+      "id": "ACT-094",
+      "siteId": "SITE-046",
+      "issueId": "ISS-094",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-22T20:10:00.000Z"
+    },
+    {
+      "id": "ACT-095",
+      "siteId": "SITE-046",
+      "issueId": "ISS-095",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-26T02:41:00.000Z"
+    },
+    {
+      "id": "ACT-096",
+      "siteId": "SITE-047",
+      "issueId": "ISS-096",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-06T10:14:00.000Z"
+    },
+    {
+      "id": "ACT-097",
+      "siteId": "SITE-047",
+      "issueId": "ISS-097",
+      "action": "Issue Created",
+      "description": "Enrollment Plateau issue opened",
+      "timestamp": "2026-11-15T13:37:00.000Z"
+    },
+    {
+      "id": "ACT-098",
+      "siteId": "SITE-048",
+      "issueId": "ISS-098",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-21T02:15:00.000Z"
+    },
+    {
+      "id": "ACT-099",
+      "siteId": "SITE-048",
+      "issueId": "ISS-099",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-08T15:57:00.000Z"
+    },
+    {
+      "id": "ACT-100",
+      "siteId": "SITE-048",
+      "issueId": "ISS-100",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-26T09:27:00.000Z"
+    },
+    {
+      "id": "ACT-101",
+      "siteId": "SITE-049",
+      "issueId": "ISS-101",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-01T05:53:00.000Z"
+    },
+    {
+      "id": "ACT-102",
+      "siteId": "SITE-049",
+      "issueId": "ISS-102",
+      "action": "Issue Created",
+      "description": "Protocol Deviation Cluster issue opened",
+      "timestamp": "2026-11-11T18:54:00.000Z"
+    },
+    {
+      "id": "ACT-103",
+      "siteId": "SITE-049",
+      "issueId": "ISS-103",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-09T21:51:00.000Z"
+    },
+    {
+      "id": "ACT-104",
+      "siteId": "SITE-050",
+      "issueId": "ISS-104",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-21T01:37:00.000Z"
+    },
+    {
+      "id": "ACT-105",
+      "siteId": "SITE-052",
+      "issueId": "ISS-105",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-27T06:23:00.000Z"
+    },
+    {
+      "id": "ACT-106",
+      "siteId": "SITE-053",
+      "issueId": "ISS-106",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-13T03:34:00.000Z"
+    },
+    {
+      "id": "ACT-107",
+      "siteId": "SITE-054",
+      "issueId": "ISS-107",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-24T17:05:00.000Z"
+    },
+    {
+      "id": "ACT-108",
+      "siteId": "SITE-054",
+      "issueId": "ISS-108",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-30T17:08:00.000Z"
+    },
+    {
+      "id": "ACT-109",
+      "siteId": "SITE-055",
+      "issueId": "ISS-109",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-11T16:02:00.000Z"
+    },
+    {
+      "id": "ACT-110",
+      "siteId": "SITE-055",
+      "issueId": "ISS-110",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-25T13:31:00.000Z"
+    },
+    {
+      "id": "ACT-111",
+      "siteId": "SITE-056",
+      "issueId": "ISS-111",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-11T16:21:00.000Z"
+    },
+    {
+      "id": "ACT-112",
+      "siteId": "SITE-056",
+      "issueId": "ISS-112",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-01T04:33:00.000Z"
+    },
+    {
+      "id": "ACT-113",
+      "siteId": "SITE-056",
+      "issueId": "ISS-113",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-07T18:21:00.000Z"
+    },
+    {
+      "id": "ACT-114",
+      "siteId": "SITE-057",
+      "issueId": "ISS-114",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-28T04:16:00.000Z"
+    },
+    {
+      "id": "ACT-115",
+      "siteId": "SITE-057",
+      "issueId": "ISS-115",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-30T20:43:00.000Z"
+    },
+    {
+      "id": "ACT-116",
+      "siteId": "SITE-058",
+      "issueId": "ISS-116",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-18T12:03:00.000Z"
+    },
+    {
+      "id": "ACT-117",
+      "siteId": "SITE-058",
+      "issueId": "ISS-117",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-13T11:18:00.000Z"
+    },
+    {
+      "id": "ACT-118",
+      "siteId": "SITE-059",
+      "issueId": "ISS-118",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-03T22:05:00.000Z"
+    },
+    {
+      "id": "ACT-119",
+      "siteId": "SITE-059",
+      "issueId": "ISS-119",
+      "action": "Issue Created",
+      "description": "Enrollment Plateau issue opened",
+      "timestamp": "2026-11-03T17:02:00.000Z"
+    },
+    {
+      "id": "ACT-120",
+      "siteId": "SITE-060",
+      "issueId": "ISS-120",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-15T22:09:00.000Z"
+    },
+    {
+      "id": "ACT-121",
+      "siteId": "SITE-060",
+      "issueId": "ISS-121",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-13T04:31:00.000Z"
+    },
+    {
+      "id": "ACT-122",
+      "siteId": "SITE-060",
+      "issueId": "ISS-122",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-24T18:48:00.000Z"
+    },
+    {
+      "id": "ACT-123",
+      "siteId": "SITE-061",
+      "issueId": "ISS-123",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-13T23:08:00.000Z"
+    },
+    {
+      "id": "ACT-124",
+      "siteId": "SITE-061",
+      "issueId": "ISS-124",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-27T11:27:00.000Z"
+    },
+    {
+      "id": "ACT-125",
+      "siteId": "SITE-061",
+      "issueId": "ISS-125",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-30T12:30:00.000Z"
+    },
+    {
+      "id": "ACT-126",
+      "siteId": "SITE-062",
+      "issueId": "ISS-126",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-28T23:02:00.000Z"
+    },
+    {
+      "id": "ACT-127",
+      "siteId": "SITE-063",
+      "issueId": "ISS-127",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-07T10:54:00.000Z"
+    },
+    {
+      "id": "ACT-128",
+      "siteId": "SITE-064",
+      "issueId": "ISS-128",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-28T09:13:00.000Z"
+    },
+    {
+      "id": "ACT-129",
+      "siteId": "SITE-064",
+      "issueId": "ISS-129",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-11T02:49:00.000Z"
+    },
+    {
+      "id": "ACT-130",
+      "siteId": "SITE-065",
+      "issueId": "ISS-130",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-26T21:39:00.000Z"
+    },
+    {
+      "id": "ACT-131",
+      "siteId": "SITE-065",
+      "issueId": "ISS-131",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-05T05:59:00.000Z"
+    },
+    {
+      "id": "ACT-132",
+      "siteId": "SITE-066",
+      "issueId": "ISS-132",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-10T17:33:00.000Z"
+    },
+    {
+      "id": "ACT-133",
+      "siteId": "SITE-066",
+      "issueId": "ISS-133",
+      "action": "Issue Created",
+      "description": "Enrollment Plateau issue opened",
+      "timestamp": "2026-11-02T15:50:00.000Z"
+    },
+    {
+      "id": "ACT-134",
+      "siteId": "SITE-066",
+      "issueId": "ISS-134",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-29T02:30:00.000Z"
+    },
+    {
+      "id": "ACT-135",
+      "siteId": "SITE-067",
+      "issueId": "ISS-135",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-28T15:43:00.000Z"
+    },
+    {
+      "id": "ACT-136",
+      "siteId": "SITE-068",
+      "issueId": "ISS-136",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-14T03:53:00.000Z"
+    },
+    {
+      "id": "ACT-137",
+      "siteId": "SITE-068",
+      "issueId": "ISS-137",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-06T11:40:00.000Z"
+    },
+    {
+      "id": "ACT-138",
+      "siteId": "SITE-068",
+      "issueId": "ISS-138",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-03T10:17:00.000Z"
+    },
+    {
+      "id": "ACT-139",
+      "siteId": "SITE-069",
+      "issueId": "ISS-139",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-15T18:13:00.000Z"
+    },
+    {
+      "id": "ACT-140",
+      "siteId": "SITE-069",
+      "issueId": "ISS-140",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-10T23:47:00.000Z"
+    },
+    {
+      "id": "ACT-141",
+      "siteId": "SITE-070",
+      "issueId": "ISS-141",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-11T02:36:00.000Z"
+    },
+    {
+      "id": "ACT-142",
+      "siteId": "SITE-070",
+      "issueId": "ISS-142",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-22T13:38:00.000Z"
+    },
+    {
+      "id": "ACT-143",
+      "siteId": "SITE-071",
+      "issueId": "ISS-143",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-13T15:34:00.000Z"
+    },
+    {
+      "id": "ACT-144",
+      "siteId": "SITE-071",
+      "issueId": "ISS-144",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-05T11:01:00.000Z"
+    },
+    {
+      "id": "ACT-145",
+      "siteId": "SITE-071",
+      "issueId": "ISS-145",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-17T23:32:00.000Z"
+    },
+    {
+      "id": "ACT-146",
+      "siteId": "SITE-072",
+      "issueId": "ISS-146",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-30T06:20:00.000Z"
+    },
+    {
+      "id": "ACT-147",
+      "siteId": "SITE-072",
+      "issueId": "ISS-147",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-19T03:54:00.000Z"
+    },
+    {
+      "id": "ACT-148",
+      "siteId": "SITE-072",
+      "issueId": "ISS-148",
+      "action": "Issue Created",
+      "description": "Protocol Deviation Cluster issue opened",
+      "timestamp": "2026-11-01T00:34:00.000Z"
+    },
+    {
+      "id": "ACT-149",
+      "siteId": "SITE-073",
+      "issueId": "ISS-149",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-28T03:23:00.000Z"
+    },
+    {
+      "id": "ACT-150",
+      "siteId": "SITE-074",
+      "issueId": "ISS-150",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-02T22:36:00.000Z"
+    },
+    {
+      "id": "ACT-151",
+      "siteId": "SITE-074",
+      "issueId": "ISS-151",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-04T21:56:00.000Z"
+    },
+    {
+      "id": "ACT-152",
+      "siteId": "SITE-075",
+      "issueId": "ISS-152",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-09T09:11:00.000Z"
+    },
+    {
+      "id": "ACT-153",
+      "siteId": "SITE-077",
+      "issueId": "ISS-153",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-08T11:24:00.000Z"
+    },
+    {
+      "id": "ACT-154",
+      "siteId": "SITE-077",
+      "issueId": "ISS-154",
+      "action": "Issue Created",
+      "description": "Protocol Deviation Cluster issue opened",
+      "timestamp": "2026-11-15T09:34:00.000Z"
+    },
+    {
+      "id": "ACT-155",
+      "siteId": "SITE-077",
+      "issueId": "ISS-155",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-02T15:46:00.000Z"
+    },
+    {
+      "id": "ACT-156",
+      "siteId": "SITE-078",
+      "issueId": "ISS-156",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-02T07:42:00.000Z"
+    },
+    {
+      "id": "ACT-157",
+      "siteId": "SITE-078",
+      "issueId": "ISS-157",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-06T07:15:00.000Z"
+    },
+    {
+      "id": "ACT-158",
+      "siteId": "SITE-078",
+      "issueId": "ISS-158",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-16T09:24:00.000Z"
+    },
+    {
+      "id": "ACT-159",
+      "siteId": "SITE-079",
+      "issueId": "ISS-159",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-26T11:33:00.000Z"
+    },
+    {
+      "id": "ACT-160",
+      "siteId": "SITE-079",
+      "issueId": "ISS-160",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-26T04:54:00.000Z"
+    },
+    {
+      "id": "ACT-161",
+      "siteId": "SITE-079",
+      "issueId": "ISS-161",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-26T07:46:00.000Z"
+    },
+    {
+      "id": "ACT-162",
+      "siteId": "SITE-080",
+      "issueId": "ISS-162",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-24T04:30:00.000Z"
+    },
+    {
+      "id": "ACT-163",
+      "siteId": "SITE-080",
+      "issueId": "ISS-163",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-24T04:42:00.000Z"
+    },
+    {
+      "id": "ACT-164",
+      "siteId": "SITE-080",
+      "issueId": "ISS-164",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-28T18:47:00.000Z"
+    },
+    {
+      "id": "ACT-165",
+      "siteId": "SITE-081",
+      "issueId": "ISS-165",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-26T12:01:00.000Z"
+    },
+    {
+      "id": "ACT-166",
+      "siteId": "SITE-081",
+      "issueId": "ISS-166",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-17T14:10:00.000Z"
+    },
+    {
+      "id": "ACT-167",
+      "siteId": "SITE-081",
+      "issueId": "ISS-167",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-10T23:52:00.000Z"
+    },
+    {
+      "id": "ACT-168",
+      "siteId": "SITE-082",
+      "issueId": "ISS-168",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-24T08:36:00.000Z"
+    },
+    {
+      "id": "ACT-169",
+      "siteId": "SITE-082",
+      "issueId": "ISS-169",
+      "action": "Issue Created",
+      "description": "Critical Enrollment Shortfall issue opened",
+      "timestamp": "2026-11-26T15:53:00.000Z"
+    },
+    {
+      "id": "ACT-170",
+      "siteId": "SITE-083",
+      "issueId": "ISS-170",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-14T11:18:00.000Z"
+    },
+    {
+      "id": "ACT-171",
+      "siteId": "SITE-083",
+      "issueId": "ISS-171",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-05T13:43:00.000Z"
+    },
+    {
+      "id": "ACT-172",
+      "siteId": "SITE-083",
+      "issueId": "ISS-172",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-22T07:36:00.000Z"
+    },
+    {
+      "id": "ACT-173",
+      "siteId": "SITE-084",
+      "issueId": "ISS-173",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-29T10:17:00.000Z"
+    },
+    {
+      "id": "ACT-174",
+      "siteId": "SITE-084",
+      "issueId": "ISS-174",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-28T20:29:00.000Z"
+    },
+    {
+      "id": "ACT-175",
+      "siteId": "SITE-085",
+      "issueId": "ISS-175",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-06T08:13:00.000Z"
+    },
+    {
+      "id": "ACT-176",
+      "siteId": "SITE-085",
+      "issueId": "ISS-176",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-09T07:28:00.000Z"
+    },
+    {
+      "id": "ACT-177",
+      "siteId": "SITE-086",
+      "issueId": "ISS-177",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-16T00:20:00.000Z"
+    },
+    {
+      "id": "ACT-178",
+      "siteId": "SITE-086",
+      "issueId": "ISS-178",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-15T06:21:00.000Z"
+    },
+    {
+      "id": "ACT-179",
+      "siteId": "SITE-087",
+      "issueId": "ISS-179",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-25T07:52:00.000Z"
+    },
+    {
+      "id": "ACT-180",
+      "siteId": "SITE-088",
+      "issueId": "ISS-180",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-10T01:09:00.000Z"
+    },
+    {
+      "id": "ACT-181",
+      "siteId": "SITE-088",
+      "issueId": "ISS-181",
+      "action": "Issue Created",
+      "description": "Enrollment Plateau issue opened",
+      "timestamp": "2026-11-05T05:05:00.000Z"
+    },
+    {
+      "id": "ACT-182",
+      "siteId": "SITE-088",
+      "issueId": "ISS-182",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-11T06:20:00.000Z"
+    },
+    {
+      "id": "ACT-183",
+      "siteId": "SITE-089",
+      "issueId": "ISS-183",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-24T17:46:00.000Z"
+    },
+    {
+      "id": "ACT-184",
+      "siteId": "SITE-090",
+      "issueId": "ISS-184",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-06T02:34:00.000Z"
+    },
+    {
+      "id": "ACT-185",
+      "siteId": "SITE-090",
+      "issueId": "ISS-185",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-20T08:59:00.000Z"
+    },
+    {
+      "id": "ACT-186",
+      "siteId": "SITE-091",
+      "issueId": "ISS-186",
+      "action": "Issue Created",
+      "description": "Unresolved Query Accumulation issue opened",
+      "timestamp": "2026-11-24T23:27:00.000Z"
+    },
+    {
+      "id": "ACT-187",
+      "siteId": "SITE-091",
+      "issueId": "ISS-187",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-21T13:01:00.000Z"
+    },
+    {
+      "id": "ACT-188",
+      "siteId": "SITE-091",
+      "issueId": "ISS-188",
+      "action": "Issue Created",
+      "description": "Screening Failure Spike issue opened",
+      "timestamp": "2026-11-27T23:53:00.000Z"
+    },
+    {
+      "id": "ACT-189",
+      "siteId": "SITE-092",
+      "issueId": "ISS-189",
+      "action": "Issue Created",
+      "description": "Consent Form Delays issue opened",
+      "timestamp": "2026-11-07T21:42:00.000Z"
+    },
+    {
+      "id": "ACT-190",
+      "siteId": "SITE-092",
+      "issueId": "ISS-190",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-28T19:25:00.000Z"
+    },
+    {
+      "id": "ACT-191",
+      "siteId": "SITE-093",
+      "issueId": "ISS-191",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-21T15:12:00.000Z"
+    },
+    {
+      "id": "ACT-192",
+      "siteId": "SITE-093",
+      "issueId": "ISS-192",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-10T21:33:00.000Z"
+    },
+    {
+      "id": "ACT-193",
+      "siteId": "SITE-093",
+      "issueId": "ISS-193",
+      "action": "Issue Created",
+      "description": "Critical Visit Window Misses issue opened",
+      "timestamp": "2026-11-13T16:55:00.000Z"
+    },
+    {
+      "id": "ACT-194",
+      "siteId": "SITE-094",
+      "issueId": "ISS-194",
+      "action": "Issue Created",
+      "description": "Data Query Backlog issue opened",
+      "timestamp": "2026-11-12T15:27:00.000Z"
+    },
+    {
+      "id": "ACT-195",
+      "siteId": "SITE-095",
+      "issueId": "ISS-195",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-09T21:55:00.000Z"
+    },
+    {
+      "id": "ACT-196",
+      "siteId": "SITE-095",
+      "issueId": "ISS-196",
+      "action": "Issue Created",
+      "description": "Recruitment Site Closure Risk issue opened",
+      "timestamp": "2026-11-16T07:29:00.000Z"
+    },
+    {
+      "id": "ACT-197",
+      "siteId": "SITE-096",
+      "issueId": "ISS-197",
+      "action": "Issue Created",
+      "description": "Delayed Site Reporting issue opened",
+      "timestamp": "2026-11-24T01:18:00.000Z"
+    },
+    {
+      "id": "ACT-198",
+      "siteId": "SITE-096",
+      "issueId": "ISS-198",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-16T05:06:00.000Z"
+    },
+    {
+      "id": "ACT-199",
+      "siteId": "SITE-096",
+      "issueId": "ISS-199",
+      "action": "Issue Created",
+      "description": "Missed Visit Pattern issue opened",
+      "timestamp": "2026-11-30T20:48:00.000Z"
+    },
+    {
+      "id": "ACT-200",
+      "siteId": "SITE-097",
+      "issueId": "ISS-200",
+      "action": "Issue Created",
+      "description": "Source Document Discrepancies issue opened",
+      "timestamp": "2026-11-23T00:10:00.000Z"
+    },
+    {
+      "id": "ACT-201",
+      "siteId": "SITE-097",
+      "issueId": "ISS-201",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-17T15:11:00.000Z"
+    },
+    {
+      "id": "ACT-202",
+      "siteId": "SITE-098",
+      "issueId": "ISS-202",
+      "action": "Issue Created",
+      "description": "Data Integrity Concerns issue opened",
+      "timestamp": "2026-11-25T02:29:00.000Z"
+    },
+    {
+      "id": "ACT-203",
+      "siteId": "SITE-099",
+      "issueId": "ISS-203",
+      "action": "Issue Created",
+      "description": "Overdue Visit Crisis issue opened",
+      "timestamp": "2026-11-26T12:46:00.000Z"
+    },
+    {
+      "id": "ACT-204",
+      "siteId": "SITE-099",
+      "issueId": "ISS-204",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-22T21:53:00.000Z"
+    },
+    {
+      "id": "ACT-205",
+      "siteId": "SITE-099",
+      "issueId": "ISS-205",
+      "action": "Issue Created",
+      "description": "Overdue Visit Follow-up issue opened",
+      "timestamp": "2026-11-22T12:57:00.000Z"
+    },
+    {
+      "id": "ACT-206",
+      "siteId": "SITE-100",
+      "issueId": "ISS-206",
+      "action": "Issue Created",
+      "description": "CRF Completion Delays issue opened",
+      "timestamp": "2026-11-02T12:27:00.000Z"
+    }
+  ]
+}
