@@ -60,16 +60,19 @@ Pharmaceutical companies run clinical studies across dozens of hospitals/researc
 
 ```
 src/
-├── components/           # Shared UI components
-│   ├── Header.tsx
-│   ├── KPICard.tsx
+├── components/
+|    └── ui/          # Shared UI Presentational components
+|          ├── Header.tsx
+|          ├── KPICard.tsx
+|          ├── RiskBadge.tsx
+│          ├── LoadingSkeleton.tsx
+│          ├── EmptyState.tsx
+│          ├── ErrorState.tsx
+│          ├── KPIStrip.tsx
+│          ├── Pagination.tsx
 │   ├── SiteTable.tsx
 │   ├── SiteFilters.tsx
 │   ├── SiteDetailsDrawer.tsx
-│   ├── RiskBadge.tsx
-│   ├── LoadingSkeleton.tsx
-│   ├── EmptyState.tsx
-│   ├── ErrorState.tsx
 │   └── ErrorBoundary.tsx
 ├── features/
 │   └── sites/
