@@ -8,10 +8,6 @@ A React + TypeScript dashboard for Clinical Operations Managers to monitor resea
 
 **TrialPulse** is a React + TypeScript dashboard built for Clinical Operations Managers to monitor research site performance across clinical trials. It consolidates enrollment progress, operational risks, overdue visits, and unresolved data queries into a single actionable workspace.
 
-**Built for:** Frontend Engineer Technical Assessment
-**Stack:** React 18, TypeScript (strict), Vite, Tailwind CSS v4, TanStack Query v5, Lucide React, Vitest + React Testing Library
-**Architecture:** Feature-oriented, server-state-first with TanStack Query, derived state via pure functions
-
 ---
 
 ## Problem Statement
